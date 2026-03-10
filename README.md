@@ -19,9 +19,7 @@ A multi-threaded TCP chat client written in C, built for the `mycord` chat servi
 ## Usage
 
 ```
-usage: ./client [-h] [--port PORT] [--ip IP] [--domain DOMAIN] [--quiet]
-
-mycord client
+usage: ./client [-h or --help] [--port PORT] [--ip IP] [--domain DOMAIN] [--quiet]
 
 options:
   --help                show this help message and exit
