@@ -103,6 +103,12 @@ All error paths are handled explicitly. Signal handlers catch interrupt signals 
 
 ---
 
+## Acknowledgements
+
+This project was completed as a course assignment for CMPSC311: Systems Programming. `server.py` was provided for local testing purposes — all client-side implementation in `client.c` is my own work.
+
+---
+
 ## Tools & Technologies
 
 `C` · `GCC` · `GDB` · `Valgrind` · `POSIX Threads` · `BSD Sockets` · `Unix/Linux (Red Hat)` · `Git`
